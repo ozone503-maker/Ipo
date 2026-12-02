@@ -1,4 +1,4 @@
-# Ipo — Bio
+# Ipo Bio
 
 ## Short bio
 
