@@ -17,3 +17,6 @@ Ipo is the tall pink humanoid dog, the face and heart of Fruity Puppy skin nutri
 - YouTube: https://www.youtube.com/@FruityPuppySkinScience
 - X: https://x.com/FruityPuppyIpo
 - Facebook Page: https://www.facebook.com/fruity.puppy.ipo
+
+## stills/
+Still photos of Ipo (not videos) for posts and photo albums, including the fish investigation series with Erv at the aquarium and Petco.
